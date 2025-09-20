@@ -1,0 +1,59 @@
+match_id,Team1,Team1_id,Team2,Team2_id,match_date,Venue_Name,Country_Name,Toss_Winner,Toss_Name,match_winner,Win_Type,Outcome_Type,ManOfMach,Win_Margin
+335987,Royal Challengers Bangalore,2,Kolkata Knight Riders,1,2008-04-18,M Chinnaswamy Stadium,India,Royal Challengers Bangalore,field,Kolkata Knight Riders,runs,Result,BB McCullum,140
+335988,Kings XI Punjab,4,Chennai Super Kings,3,2008-04-19,Punjab Cricket Association Stadium Mohali,India,Chennai Super Kings,bat,Chennai Super Kings,runs,Result,MEK Hussey,33
+335989,Delhi Daredevils,6,Rajasthan Royals,5,2008-04-19,Feroz Shah Kotla,India,Rajasthan Royals,bat,Delhi Daredevils,wickets,Result,MF Maharoof,9
+335990,Mumbai Indians,7,Royal Challengers Bangalore,2,2008-04-20,Wankhede Stadium,India,Mumbai Indians,bat,Royal Challengers Bangalore,wickets,Result,MV Boucher,5
+335991,Kolkata Knight Riders,1,Deccan Chargers,8,2008-04-20,Eden Gardens,India,Deccan Chargers,bat,Kolkata Knight Riders,wickets,Result,DJ Hussey,5
+335992,Rajasthan Royals,5,Kings XI Punjab,4,2008-04-21,Sawai Mansingh Stadium,India,Kings XI Punjab,bat,Rajasthan Royals,wickets,Result,SR Watson,6
+335993,Deccan Chargers,8,Delhi Daredevils,6,2008-04-22,Rajiv Gandhi International Stadium Uppal,India,Deccan Chargers,bat,Delhi Daredevils,wickets,Result,V Sehwag,9
+335994,Chennai Super Kings,3,Mumbai Indians,7,2008-04-23,MA Chidambaram Stadium Chepauk,India,Mumbai Indians,field,Chennai Super Kings,runs,Result,ML Hayden,6
+335995,Deccan Chargers,8,Rajasthan Royals,5,2008-04-24,Rajiv Gandhi International Stadium Uppal,India,Rajasthan Royals,field,Rajasthan Royals,wickets,Result,YK Pathan,3
+335996,Kings XI Punjab,4,Mumbai Indians,7,2008-04-25,Punjab Cricket Association Stadium Mohali,India,Mumbai Indians,field,Kings XI Punjab,runs,Result,KC Sangakkara,66
+335997,Royal Challengers Bangalore,2,Rajasthan Royals,5,2008-04-26,M Chinnaswamy Stadium,India,Rajasthan Royals,field,Rajasthan Royals,wickets,Result,SR Watson,7
+335998,Chennai Super Kings,3,Kolkata Knight Riders,1,2008-04-26,MA Chidambaram Stadium Chepauk,India,Kolkata Knight Riders,bat,Chennai Super Kings,wickets,Result,JDP Oram,9
+335999,Mumbai Indians,7,Deccan Chargers,8,2008-04-27,Dr DY Patil Sports Academy,India,Deccan Chargers,field,Deccan Chargers,wickets,Result,AC Gilchrist,10
+336000,Kings XI Punjab,4,Delhi Daredevils,6,2008-04-27,Punjab Cricket Association Stadium Mohali,India,Delhi Daredevils,bat,Kings XI Punjab,wickets,Result,SM Katich,4
+336001,Royal Challengers Bangalore,2,Chennai Super Kings,3,2008-04-28,M Chinnaswamy Stadium,India,Chennai Super Kings,bat,Chennai Super Kings,runs,Result,MS Dhoni,13
+336002,Kolkata Knight Riders,1,Mumbai Indians,7,2008-04-29,Eden Gardens,India,Kolkata Knight Riders,bat,Mumbai Indians,wickets,Result,ST Jayasuriya,7
+336003,Delhi Daredevils,6,Royal Challengers Bangalore,2,2008-04-30,Feroz Shah Kotla,India,Royal Challengers Bangalore,field,Delhi Daredevils,runs,Result,GD McGrath,10
+336004,Deccan Chargers,8,Kings XI Punjab,4,2008-05-01,Rajiv Gandhi International Stadium Uppal,India,Kings XI Punjab,field,Kings XI Punjab,wickets,Result,SE Marsh,7
+336005,Rajasthan Royals,5,Kolkata Knight Riders,1,2008-05-01,Sawai Mansingh Stadium,India,Rajasthan Royals,bat,Rajasthan Royals,runs,Result,SA Asnodkar,45
+336006,Chennai Super Kings,3,Delhi Daredevils,6,2008-05-02,MA Chidambaram Stadium Chepauk,India,Chennai Super Kings,bat,Delhi Daredevils,wickets,Result,V Sehwag,8
+336007,Deccan Chargers,8,Royal Challengers Bangalore,2,2008-05-25,Rajiv Gandhi International Stadium Uppal,India,Deccan Chargers,bat,Royal Challengers Bangalore,wickets,Result,R Vinay Kumar,5
+336008,Kings XI Punjab,4,Kolkata Knight Riders,1,2008-05-03,Punjab Cricket Association Stadium Mohali,India,Kings XI Punjab,bat,Kings XI Punjab,runs,Result,IK Pathan,9
+336009,Mumbai Indians,7,Delhi Daredevils,6,2008-05-04,Dr DY Patil Sports Academy,India,Delhi Daredevils,field,Mumbai Indians,runs,Result,SM Pollock,29
+336010,Rajasthan Royals,5,Chennai Super Kings,3,2008-05-04,Sawai Mansingh Stadium,India,Chennai Super Kings,bat,Rajasthan Royals,wickets,Result,Sohail Tanvir,8
+336011,Royal Challengers Bangalore,2,Kings XI Punjab,4,2008-05-05,M Chinnaswamy Stadium,India,Kings XI Punjab,field,Kings XI Punjab,wickets,Result,S Sreesanth,6
+336012,Chennai Super Kings,3,Deccan Chargers,8,2008-05-06,MA Chidambaram Stadium Chepauk,India,Deccan Chargers,field,Deccan Chargers,wickets,Result,AC Gilchrist,7
+336013,Mumbai Indians,7,Rajasthan Royals,5,2008-05-07,Dr DY Patil Sports Academy,India,Mumbai Indians,field,Mumbai Indians,wickets,Result,A Nehra,7
+336014,Delhi Daredevils,6,Chennai Super Kings,3,2008-05-08,Feroz Shah Kotla,India,Chennai Super Kings,field,Chennai Super Kings,wickets,Result,MS Dhoni,4
+336015,Kolkata Knight Riders,1,Royal Challengers Bangalore,2,2008-05-08,Eden Gardens,India,Kolkata Knight Riders,bat,Kolkata Knight Riders,runs,Result,SC Ganguly,5
+336016,Rajasthan Royals,5,Deccan Chargers,8,2008-05-09,Sawai Mansingh Stadium,India,Rajasthan Royals,field,Rajasthan Royals,wickets,Result,YK Pathan,8
+336017,Royal Challengers Bangalore,2,Mumbai Indians,7,2008-05-28,M Chinnaswamy Stadium,India,Mumbai Indians,field,Mumbai Indians,wickets,Result,CRD Fernando,9
+336018,Chennai Super Kings,3,Kings XI Punjab,4,2008-05-10,MA Chidambaram Stadium Chepauk,India,Kings XI Punjab,field,Chennai Super Kings,runs,Result,L Balaji,18
+336019,Deccan Chargers,8,Kolkata Knight Riders,1,2008-05-11,Rajiv Gandhi International Stadium Uppal,India,Kolkata Knight Riders,bat,Kolkata Knight Riders,runs,Result,SC Ganguly,23
+336020,Rajasthan Royals,5,Delhi Daredevils,6,2008-05-11,Sawai Mansingh Stadium,India,Rajasthan Royals,field,Rajasthan Royals,wickets,Result,SR Watson,3
+336021,Kings XI Punjab,4,Royal Challengers Bangalore,2,2008-05-12,Punjab Cricket Association Stadium Mohali,India,Royal Challengers Bangalore,bat,Kings XI Punjab,wickets,Result,SE Marsh,9
+336022,Kolkata Knight Riders,1,Delhi Daredevils,6,2008-05-13,Eden Gardens,India,Kolkata Knight Riders,bat,Kolkata Knight Riders,runs,Result,Shoaib Akhtar,23
+336023,Mumbai Indians,7,Chennai Super Kings,3,2008-05-14,Wankhede Stadium,India,Mumbai Indians,field,Mumbai Indians,wickets,Result,ST Jayasuriya,9
+336024,Kings XI Punjab,4,Rajasthan Royals,5,2008-05-28,Punjab Cricket Association Stadium Mohali,India,Rajasthan Royals,field,Kings XI Punjab,runs,Result,SE Marsh,41
+336025,Delhi Daredevils,6,Deccan Chargers,8,2008-05-15,Feroz Shah Kotla,India,Deccan Chargers,field,Delhi Daredevils,runs,Result,A Mishra,12
+336026,Mumbai Indians,7,Kolkata Knight Riders,1,2008-05-16,Wankhede Stadium,India,Mumbai Indians,field,Mumbai Indians,wickets,Result,SM Pollock,8
+336027,Delhi Daredevils,6,Kings XI Punjab,4,2008-05-17,Feroz Shah Kotla,India,Delhi Daredevils,bat,Kings XI Punjab,runs,Result,DPMD Jayawardene,6
+336028,Rajasthan Royals,5,Royal Challengers Bangalore,2,2008-05-17,Sawai Mansingh Stadium,India,Royal Challengers Bangalore,field,Rajasthan Royals,runs,Result,GC Smith,65
+336029,Deccan Chargers,8,Mumbai Indians,7,2008-05-18,Rajiv Gandhi International Stadium Uppal,India,Deccan Chargers,field,Mumbai Indians,runs,Result,DJ Bravo,25
+336030,Kolkata Knight Riders,1,Chennai Super Kings,3,2008-05-18,Eden Gardens,India,Kolkata Knight Riders,bat,Chennai Super Kings,runs,Result,M Ntini,3
+336031,Royal Challengers Bangalore,2,Delhi Daredevils,6,2008-05-19,M Chinnaswamy Stadium,India,Delhi Daredevils,field,Delhi Daredevils,wickets,Result,SP Goswami,5
+336032,Kolkata Knight Riders,1,Rajasthan Royals,5,2008-05-20,Eden Gardens,India,Rajasthan Royals,field,Rajasthan Royals,wickets,Result,YK Pathan,6
+336033,Mumbai Indians,7,Kings XI Punjab,4,2008-05-21,Wankhede Stadium,India,Mumbai Indians,field,Kings XI Punjab,runs,Result,SE Marsh,1
+336034,Chennai Super Kings,3,Royal Challengers Bangalore,2,2008-05-21,MA Chidambaram Stadium Chepauk,India,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,Result,A Kumble,14
+336036,Kings XI Punjab,4,Deccan Chargers,8,2008-05-23,Punjab Cricket Association Stadium Mohali,India,Kings XI Punjab,field,Kings XI Punjab,wickets,Result,SE Marsh,6
+336037,Delhi Daredevils,6,Mumbai Indians,7,2008-05-24,Feroz Shah Kotla,India,Delhi Daredevils,field,Delhi Daredevils,wickets,Result,KD Karthik,5
+336038,Chennai Super Kings,3,Rajasthan Royals,5,2008-05-24,MA Chidambaram Stadium Chepauk,India,Rajasthan Royals,bat,Rajasthan Royals,runs,Result,JA Morkel,10
+336039,Royal Challengers Bangalore,2,Deccan Chargers,8,2008-05-03,M Chinnaswamy Stadium,India,Deccan Chargers,field,Royal Challengers Bangalore,runs,Result,P Kumar,3
+336040,Kolkata Knight Riders,1,Kings XI Punjab,4,2008-05-25,Eden Gardens,India,Kings XI Punjab,bat,Kolkata Knight Riders,wickets,Result,Umar Gul,3
+336041,Rajasthan Royals,5,Mumbai Indians,7,2008-05-26,Sawai Mansingh Stadium,India,Rajasthan Royals,field,Rajasthan Royals,wickets,Result,Sohail Tanvir,5
+336042,Deccan Chargers,8,Chennai Super Kings,3,2008-05-27,Rajiv Gandhi International Stadium Uppal,India,Deccan Chargers,bat,Chennai Super Kings,wickets,Result,SK Raina,7
+336043,Delhi Daredevils,6,Rajasthan Royals,5,2008-05-30,Wankhede Stadium,India,Delhi Daredevils,field,Rajasthan Royals,runs,Result,SR Watson,105
+336044,Chennai Super Kings,3,Kings XI Punjab,4,2008-05-31,Wankhede Stadium,India,Kings XI Punjab,bat,Chennai Super Kings,wickets,Result,M Ntini,9
+336045,Chennai Super Kings,3,Rajasthan Royals,5,2008-06-01,Dr DY Patil Sports Academy,India,Rajasthan Royals,field,Rajasthan Royals,wickets,Result,YK Pathan,3
