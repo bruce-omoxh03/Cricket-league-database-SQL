@@ -1,2 +1,2 @@
-# Cricket-league-database-SQL
-Creation and manipulation of Cricket League database for data management.
+# IPL-database-SQL
+Creation and manipulation of 2008 IPL Cricket League database for data management.
